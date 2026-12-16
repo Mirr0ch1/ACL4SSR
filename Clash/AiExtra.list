@@ -1,0 +1,5 @@
+# OpenAi.list 中未被 AI.list 覆盖、仍需归入 💬 Ai平台 的 3 条规则
+# 来源：ACL4SSR/ACL4SSR/master/Clash/Ruleset/OpenAi.list（2026-12-16 快照）
+DOMAIN-SUFFIX,challenges.cloudflare.com
+DOMAIN-SUFFIX,sentry.io
+DOMAIN-SUFFIX,stripe.com
